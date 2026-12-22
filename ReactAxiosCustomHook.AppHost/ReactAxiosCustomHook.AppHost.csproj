@@ -1,4 +1,4 @@
-<Project Sdk="Aspire.AppHost.Sdk/13.6.1">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
@@ -10,15 +10,13 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\ReactAxiosCustomHook.WebApi\ReactAxiosCustomHook.WebApi.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <PackageReference Include="Aspire.Hosting.Docker" Version="13.6.1" />
-    <PackageReference Include="Aspire.Hosting.JavaScript" Version="13.6.1" />
-    <!-- Aspire.Hosting 13.6.1 brings in MessagePack 2.5.302 (GHSA-qhrr-8q5h-9q3h).
-         Remove this once Aspire references 2.5.303 or later. -->
-    <PackageReference Include="MessagePack" Version="2.5.307" />
+    <PackageReference Include="Aspire.Hosting.AppHost" Version="17.0.2" />
+    <PackageReference Include="Aspire.Hosting.Docker" Version="17.0.2" />
+    <PackageReference Include="Aspire.Hosting.Dotnet" Version="17.0.2" />
+    <PackageReference Include="Aspire.Hosting.JavaScript" Version="17.0.2" />
+    <!-- Aspire.Hosting 17.0.2 brings in YamlDotNet 18.1.0 (GHSA-r5w3-c3gf-w53h).
+         Remove this once Aspire references 18.1.2 or later. -->
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
 </Project>
